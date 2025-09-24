@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+.env
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# Docker
+*.log
+*.pid
+*.swp
+
+# IDEs e editores
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
